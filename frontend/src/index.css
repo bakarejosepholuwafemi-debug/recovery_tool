@@ -650,3 +650,112 @@ body {
   justify-content: center;
   gap: 12px;
 }
+
+/* ─────────────────────────────────────────────────────────────
+   COMPREHENSIVE RESPONSIVENESS OVERRIDES (240px to 8K Displays)
+   ───────────────────────────────────────────────────────────── */
+
+/* Universal min-width reset to prevent unexpected layout overflows */
+*, *::before, *::after {
+  min-width: 0;
+}
+
+/* 8K Screens */
+@media (min-width: 7680px) {
+  html { font-size: 36px; }
+}
+/* 6K Screens */
+@media (min-width: 6000px) {
+  html { font-size: 28px; }
+}
+/* 4K Screens */
+@media (min-width: 3840px) {
+  html { font-size: 24px; }
+}
+/* QHD/2K Screens */
+@media (min-width: 2560px) {
+  html { font-size: 20px; }
+}
+/* Full HD Screens */
+@media (min-width: 1920px) {
+  html { font-size: 18px; }
+}
+
+/* Tablets and Laptops (< 1024px) */
+@media (max-width: 1024px) {
+  #root {
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+}
+
+/* Phones (< 768px) */
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+    gap: 1.25rem;
+  }
+  
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+/* Small Phones (< 480px) */
+@media (max-width: 480px) {
+  .scanning-visualizer {
+    padding: 1.5rem 1rem;
+  }
+  
+  .radar-ring {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .radar-percentage {
+    font-size: 2rem;
+  }
+  
+  .btn-action {
+    padding: 0.8rem 1.2rem;
+    font-size: 0.88rem;
+  }
+}
+
+/* Tiny Devices (< 360px) */
+@media (max-width: 360px) {
+  .stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .scan-options-container {
+    grid-template-columns: 1fr !important;
+    gap: 4px;
+  }
+  
+  .recovery-actions-panel {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  .selected-info {
+    justify-content: center;
+  }
+}
+
+/* Ultra Tiny Viewports (down to 240px) */
+@media (max-width: 240px) {
+  html {
+    font-size: 80%;
+  }
+  
+  .brand-title {
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+  }
+}
+
